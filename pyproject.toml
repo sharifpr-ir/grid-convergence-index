@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grid-convergence-index"
+version = "1.0.1"
+description = "Grid Convergence Index (GCI), observed order and extrapolated value from three grids"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sharif Project" }]
+keywords = ["CFD", "finite element", "verification", "GCI", "Richardson extrapolation"]
+classifiers = [
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.scripts]
+gci = "gci:main"
+
+[project.urls]
+Homepage = "https://github.com/sharifpr-ir/grid-convergence-index"
+"Method paper" = "https://doi.org/10.1115/1.2960953"
+Maintainer = "https://sharifpr.ir/"
+
+[tool.setuptools]
+package-dir = { "" = "python" }
+py-modules = ["gci"]
