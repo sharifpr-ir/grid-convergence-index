@@ -2,6 +2,8 @@
 
 Did your mesh study converge, and how large is the remaining error? Give one result on three grids and this small tool returns the observed order of accuracy, the extrapolated value and the GCI. It comes as a MATLAB function and as a Python script. Neither needs an extra package.
 
+**[Open the online calculator](https://sharifpr-ir.github.io/grid-convergence-index/)** (nothing to install)
+
 [راهنمای فارسی](#راهنمای-فارسی)
 
 ## Use
