@@ -16,7 +16,8 @@ out = gci([6.063 5.972 5.863], 1 ./ sqrt([18000 8000 4500]));
 ```
 
 ```bash
-python python/gci.py 6.063 5.972 5.863 --cells 18000 8000 4500 --dim 2
+pip install grid-convergence-index
+gci 6.063 5.972 5.863 --cells 18000 8000 4500 --dim 2
 ```
 
 ```
